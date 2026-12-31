@@ -9,7 +9,7 @@ Software developer actively contributing bug fixes, performance improvements, te
 - **Languages:** TypeScript, JavaScript, Python
 - **Contributions:** Bug fixes with regression tests, performance optimizations, security & CLI hygiene, OpenAPI/JSON schema correctness, accessibility (`role="alert"`, `radiogroup`), and Hebrew i18n/documentation
 
-## Highlighted Merged Contributions (13)
+## Highlighted Merged Contributions (15)
 | Repository | Pull Request | Summary |
 | --- | --- | --- |
 | [`tradermonty/claude-trading-skills`](https://github.com/tradermonty/claude-trading-skills) | [#1383](https://github.com/tradermonty/claude-trading-skills/pull/1383) | Preserve zero `best_profit` baseline in Round 3 evaluation |
@@ -25,6 +25,8 @@ Software developer actively contributing bug fixes, performance improvements, te
 | [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#162](https://github.com/flisk-sh/platform/pull/162) | Match only `<title>` tags and allow long attributes in `findTitle` |
 | [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#165](https://github.com/flisk-sh/platform/pull/165) | Explain `ERR_PNPM_OUTDATED_LOCKFILE` and `EINTEGRITY` deploy failures |
 | [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#166](https://github.com/flisk-sh/platform/pull/166) | Explain `EACCES`, unsupported Node engine, and registry errors |
+| [`TanbirRamim/open-source-radar`](https://github.com/TanbirRamim/open-source-radar) | [#1124](https://github.com/TanbirRamim/open-source-radar/pull/1124) | Translate chapter 7 (communication) to Hebrew |
+| [`cubrid-lab/django-cubrid`](https://github.com/cubrid-lab/django-cubrid) | [#124](https://github.com/cubrid-lab/django-cubrid/pull/124) | Compile `Random()` to CUBRID `DRANDOM()` |
 
 ## Active Open-Source Ecosystems
 Contributing verified fixes, security improvements, and features across **30 public repositories** including `xdslproject/xdsl`, `melgarafael/DeskcommCRM`, `naomiaro/waveform-playlist`, `brunnojob/stackatlas`, `brunnojob/reporelief`, `lbedner/aegis-stack`, `cdimascio/express-openapi-validator`, `Redocly/openapi-sampler`, `didi/dimina`, `TerraConstructs/base`, `skillshield-hq/skillshield`, `stigmer/stigmer`, `snakemake/snakefmt`, `receptron/graphai`, `A79-ai/ampup-memory`, `cubrid-lab/django-cubrid`, `cubrid-lab/cubrid-mcp-server`, `Zacaria/hermes-activity`, `flisk-sh/platform`, `study8677/Steward`, `UC-Davis-molecular-computing/scadnano-python-package`, `shepherd-tools/shepherd`, and `TanbirRamim/open-source-radar`.
