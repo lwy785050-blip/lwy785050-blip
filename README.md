@@ -9,7 +9,7 @@ Software developer actively contributing bug fixes, performance improvements, te
 - **Languages:** TypeScript, JavaScript, Python
 - **Contributions:** Bug fixes with regression tests, performance optimizations, security & CLI hygiene, OpenAPI/JSON schema correctness, accessibility (`role="alert"`, `radiogroup`), and Hebrew i18n/documentation
 
-## Highlighted Merged Contributions
+## Highlighted Merged Contributions (13)
 | Repository | Pull Request | Summary |
 | --- | --- | --- |
 | [`tradermonty/claude-trading-skills`](https://github.com/tradermonty/claude-trading-skills) | [#1383](https://github.com/tradermonty/claude-trading-skills/pull/1383) | Preserve zero `best_profit` baseline in Round 3 evaluation |
@@ -21,9 +21,13 @@ Software developer actively contributing bug fixes, performance improvements, te
 | [`CoWork-OS/CoWork-OS`](https://github.com/CoWork-OS/CoWork-OS) | [#1472](https://github.com/CoWork-OS/CoWork-OS/pull/1472) | Add unit tests for project access rules (`ACCESS.md`) |
 | [`stigmer/stigmer`](https://github.com/stigmer/stigmer) | [#4377](https://github.com/stigmer/stigmer/pull/4377) | Stabilize install test by waiting for a positive integer PID |
 | [`kineticman/FastChannels`](https://github.com/kineticman/FastChannels) | [#146](https://github.com/kineticman/FastChannels/pull/146) | Fix broken custom preview import and remove dead Discovery code |
+| [`Zacaria/hermes-activity`](https://github.com/Zacaria/hermes-activity) | [#18](https://github.com/Zacaria/hermes-activity/pull/18) | Keep waiting conversations beyond the 100-item activity cap |
+| [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#162](https://github.com/flisk-sh/platform/pull/162) | Match only `<title>` tags and allow long attributes in `findTitle` |
+| [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#165](https://github.com/flisk-sh/platform/pull/165) | Explain `ERR_PNPM_OUTDATED_LOCKFILE` and `EINTEGRITY` deploy failures |
+| [`flisk-sh/platform`](https://github.com/flisk-sh/platform) | [#166](https://github.com/flisk-sh/platform/pull/166) | Explain `EACCES`, unsupported Node engine, and registry errors |
 
 ## Active Open-Source Ecosystems
-Currently submitting verified fixes, security improvements, and features across **30+ public repositories** including `xdslproject/xdsl`, `melgarafael/DeskcommCRM`, `naomiaro/waveform-playlist`, `brunnojob/stackatlas`, `brunnojob/reporelief`, `lbedner/aegis-stack`, `cdimascio/express-openapi-validator`, `Redocly/openapi-sampler`, `didi/dimina`, `TerraConstructs/base`, `skillshield-hq/skillshield`, `stigmer/stigmer`, `snakemake/snakefmt`, `receptron/graphai`, `A79-ai/ampup-memory`, `cubrid-lab/django-cubrid`, `cubrid-lab/cubrid-mcp-server`, `Zacaria/hermes-activity`, `study8677/Steward`, `UC-Davis-molecular-computing/scadnano-python-package`, `shepherd-tools/shepherd`, and `TanbirRamim/open-source-radar`.
+Contributing verified fixes, security improvements, and features across **30 public repositories** including `xdslproject/xdsl`, `melgarafael/DeskcommCRM`, `naomiaro/waveform-playlist`, `brunnojob/stackatlas`, `brunnojob/reporelief`, `lbedner/aegis-stack`, `cdimascio/express-openapi-validator`, `Redocly/openapi-sampler`, `didi/dimina`, `TerraConstructs/base`, `skillshield-hq/skillshield`, `stigmer/stigmer`, `snakemake/snakefmt`, `receptron/graphai`, `A79-ai/ampup-memory`, `cubrid-lab/django-cubrid`, `cubrid-lab/cubrid-mcp-server`, `Zacaria/hermes-activity`, `flisk-sh/platform`, `study8677/Steward`, `UC-Davis-molecular-computing/scadnano-python-package`, `shepherd-tools/shepherd`, and `TanbirRamim/open-source-radar`.
 
 ## Personal Project
 - [`ai-risk-gate-trading-bot`](https://github.com/lwy785050-blip/ai-risk-gate-trading-bot) — News-based trading bot with risk management rules.
