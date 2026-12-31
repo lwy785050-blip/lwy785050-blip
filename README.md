@@ -15,6 +15,7 @@ Software developer actively contributing bug fixes, performance improvements, te
 | [`tradermonty/claude-trading-skills`](https://github.com/tradermonty/claude-trading-skills) | [#1383](https://github.com/tradermonty/claude-trading-skills/pull/1383) | Preserve zero `best_profit` baseline in Round 3 evaluation |
 | [`melgarafael/DeskcommCRM`](https://github.com/melgarafael/DeskcommCRM) | [#7491](https://github.com/melgarafael/DeskcommCRM/pull/7491) | Align blocked-send outcome between cron and worker follow-up paths |
 | [`melgarafael/DeskcommCRM`](https://github.com/melgarafael/DeskcommCRM) | [#7510](https://github.com/melgarafael/DeskcommCRM/pull/7510) | Expose loss-reason list as an accessible named `radiogroup` |
+| [`melgarafael/DeskcommCRM`](https://github.com/melgarafael/DeskcommCRM) | [#7530](https://github.com/melgarafael/DeskcommCRM/pull/7530) | Clarify setup-kit preflight message when release images are unpublished |
 | [`naomiaro/waveform-playlist`](https://github.com/naomiaro/waveform-playlist) | [#1419](https://github.com/naomiaro/waveform-playlist/pull/1419) | Abort superseded worker FFT computations at the next yield |
 | [`xdslproject/xdsl`](https://github.com/xdslproject/xdsl) | [#7124](https://github.com/xdslproject/xdsl/pull/7124) | Short-circuit `verify_variadic_same_size` when length matches defs |
 | [`CoWork-OS/CoWork-OS`](https://github.com/CoWork-OS/CoWork-OS) | [#1472](https://github.com/CoWork-OS/CoWork-OS/pull/1472) | Add unit tests for project access rules (`ACCESS.md`) |
@@ -22,7 +23,7 @@ Software developer actively contributing bug fixes, performance improvements, te
 | [`kineticman/FastChannels`](https://github.com/kineticman/FastChannels) | [#146](https://github.com/kineticman/FastChannels/pull/146) | Fix broken custom preview import and remove dead Discovery code |
 
 ## Active Open-Source Ecosystems
-Currently submitting verified fixes and features across 24+ public repositories including `xdslproject/xdsl`, `melgarafael/DeskcommCRM`, `naomiaro/waveform-playlist`, `brunnojob/stackatlas`, `brunnojob/reporelief`, `lbedner/aegis-stack`, `cdimascio/express-openapi-validator`, `Redocly/openapi-sampler`, `didi/dimina`, `TerraConstructs/base`, `skillshield-hq/skillshield`, `stigmer/stigmer`, `snakemake/snakefmt`, `UC-Davis-molecular-computing/scadnano-python-package`, `shepherd-tools/shepherd`, and `TanbirRamim/open-source-radar`.
+Currently submitting verified fixes, security improvements, and features across **30+ public repositories** including `xdslproject/xdsl`, `melgarafael/DeskcommCRM`, `naomiaro/waveform-playlist`, `brunnojob/stackatlas`, `brunnojob/reporelief`, `lbedner/aegis-stack`, `cdimascio/express-openapi-validator`, `Redocly/openapi-sampler`, `didi/dimina`, `TerraConstructs/base`, `skillshield-hq/skillshield`, `stigmer/stigmer`, `snakemake/snakefmt`, `receptron/graphai`, `A79-ai/ampup-memory`, `cubrid-lab/django-cubrid`, `cubrid-lab/cubrid-mcp-server`, `Zacaria/hermes-activity`, `study8677/Steward`, `UC-Davis-molecular-computing/scadnano-python-package`, `shepherd-tools/shepherd`, and `TanbirRamim/open-source-radar`.
 
 ## Personal Project
 - [`ai-risk-gate-trading-bot`](https://github.com/lwy785050-blip/ai-risk-gate-trading-bot) — News-based trading bot with risk management rules.
